@@ -182,7 +182,9 @@
   ol.tl .tl-end .tl-n { background: var(--cy2); border-color: var(--cy2); color: #fff; }
   .msgbox .url { font-size: 13px; white-space: nowrap; }
   .msgbox { background: #fff; border: 1px dashed #b9c3cf; }
-  .for-co dl { grid-template-columns: 1fr 1fr; }
+  .for-co dl { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .for-co dl div.h dt, .for-co dl div.h dd { white-space: nowrap; }
+  .for-co dd small { display: block; }
   .for-co dl div:not(.h) { grid-column: 1 / -1; }
   .for-co dd .big { font-size: 1.6em; line-height: 1; }
   .for-co dd small { font-size: 12px; color: var(--sub); }
@@ -265,7 +267,7 @@
     <div><dt>見本</dt><dd>御社用の<wbr>ホームページ<span class="kj">を、</span><wbr>先に<wbr>無料で<wbr>作ってお見せします</dd></div>
     <div><dt>ご契約</dt><dd>完成品を<wbr>見てから<wbr>決めて<wbr>いただけます</dd></div>
     <div class="h"><dt>制作費</dt><dd><span class="num big">0</span>円</dd></div>
-    <div class="h"><dt>毎月</dt><dd style="white-space:nowrap">月<span class="num big">9,800</span>円から<small>（税別）</small></dd></div>
+    <div class="h"><dt>毎月</dt><dd><span class="kj">月<span class="num big">9,800</span>円から</span><small>（税別）</small></dd></div>
     <div><dt>運用の<wbr>内容</dt><dd>ホームページの<wbr>更新と<wbr>管<span class="kj">理、</span><wbr>SEO<wbr><span class="kj">（検</span>索対<span class="kj">策）、</span><wbr>AIO・GEO対策<wbr><span class="kj">（C</span>hatGPTなどの<wbr>AI検索に<wbr>出やすく<wbr>す<span class="kj">る）、</span><wbr>毎月の<wbr>報告な<span class="kj">ど。</span><wbr>プランに<wbr>合わせて<wbr>行います</dd></div>
     <div><dt>Googleマップ</dt><dd>MEO対策<wbr><span class="kj">（地</span>図での<wbr>検索対<span class="kj">策）</span><span class="kj">は、</span><wbr>月<span class="kj">9,800</span>円からの<wbr>追加プランです</dd></div>
   </dl>
